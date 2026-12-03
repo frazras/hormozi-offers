@@ -73,6 +73,7 @@ If the proposal compares its price with an alternative (a hire's salary, an agen
 Read [references/pricing-and-money-models.md](references/pricing-and-money-models.md) when setting prices, options, payment terms, subscriptions, upsells or downsells.
 
 - Price between the floor and the value, as high as the value supports. Show the value-to-price ratio in the note.
+- If an option is worth less to the client than its price, don't recommend it. Recommend an option whose value clears its price, or ask for the client's real figures before choosing. If even the downsell is worth less than its floor, say plainly that the offer doesn't pay for this client at this scope.
 - Give 2 or 3 options that differ in scope, not just in how payment is split:
   - **Premium** (optional): more speed, scope or access. Shown first, so the recommended option reads as reasonable.
   - **Recommended:** the full offer.
@@ -120,7 +121,7 @@ Build and Rework deliver these three parts, in this order. Follow up delivers pa
 ### 1. Offer sheet (for the client)
 
 Everything in the offer sheet that isn't safe now carries ⚠:
-- terms the user hasn't confirmed, which includes every new or changed price, option, service level, guarantee, remedy, bonus, date and limit
+- terms the user hasn't confirmed: every new or changed price, option and what it includes, service level, guarantee, remedy, bonus, date and limit
 - statements about the client that didn't come from the user, the client, the proposal or a cited source
 
 Claims tagged avoid don't appear.
@@ -156,7 +157,7 @@ For <client>: <dream outcome, in their words>
 Four parts, in this order:
 
 1. **Decide:** a numbered list with one line for every ⚠ in the offer sheet, plus every assumption a figure rests on. Each can be answered yes or no.
-2. **Numbers:** one table with a row for every price in the offer sheet. Each option's one-time and recurring prices go on separate rows, and every add-on, single service, bonus and buy-out gets its own row. Mark estimates "est." and flag any price below its floor:
+2. **Numbers:** one table with a row for every price in the offer sheet. Each option's one-time and recurring prices go on separate rows, and every add-on, single service, bonus and buy-out gets its own row. Mark estimates "est.", count the cost of an option's bonuses in its margin, and flag any price below its floor:
 
    | Option | Labour (hours × rate) | Costs | Floor | Price | Margin | Value to client | Value ÷ price |
    |---|---|---|---|---|---|---|---|
