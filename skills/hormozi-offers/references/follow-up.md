@@ -86,7 +86,7 @@ Every message is a draft, with its date and channel (email, WhatsApp, phone). Th
 > Hi <name>, just checking the proposal reached you. Is <decision-maker> the right person to go through it with, or should I send it to someone else as well?
 
 **Day 10, the guarantee (email):**
-> Hi <name>, one thing worth saying plainly: if you send the review link after each order and we haven't passed <number> reviews by <date>, the next month is on us. You don't carry that risk.
+> Hi <name>, one thing worth saying plainly: if you send the review link after each order and we haven't passed <number> reviews by <date>, the next month is on us.
 
 **Day 21, a smaller first step (WhatsApp):**
 > Hi <name>, if the full package is more than you want to take on right now, we could start with just <smaller scope> at <price> a month and add the rest when you're ready. Would that suit you better?

@@ -83,7 +83,7 @@ Read [references/pricing-and-money-models.md](references/pricing-and-money-model
 ## Step 4: Build the offer
 
 1. **Dream outcome:** one sentence, in the client's words.
-2. **Obstacles:** list everything that could stop them getting it, before, during and after the work. Tag each with the doubt it raises: "not worth it", "won't work for us", "too hard", "too slow". Mark each one **stated** (the user, the client or the proposal said it) or **inferred**. Stated obstacles can go in the offer sheet; inferred ones go in the note as questions to confirm.
+2. **Obstacles:** list everything that could stop them getting it, before, during and after the work. Tag each with the doubt it raises: "not worth it", "won't work for us", "too hard", "too slow". Mark each one **stated** (the user, the client or the proposal said it) or **inferred**. Inferred ones carry ⚠ in the offer sheet, with a question for the client in the note.
 3. **Solutions:** turn each obstacle into a solution, and choose how to deliver it: done for them, done with them, or done by them; one-to-one, small group or one-to-many; in person, live online or recorded; how fast you respond.
 4. **Trim and stack:** drop what costs a lot to deliver and adds little, then what adds little at any cost. Keep what adds a lot. The kept parts, each named, form the package.
 5. **Name it** with MAGIC, and add a **guarantee**, **bonuses** and a **reason to decide now**. Read [references/guarantees-bonuses-urgency.md](references/guarantees-bonuses-urgency.md) for each.
@@ -99,10 +99,10 @@ The rules those parts must meet:
 Tag every claim about results, figures or the client:
 
 - **safe now:** from the user, the proposal, or a cited source.
-- **safe once <step>:** true after a named step, such as "once the client confirms their average order". It stays out of the offer sheet until that step is done.
+- **safe once <step>:** true after a named step, such as "once the client confirms their average order". In the offer sheet it carries ⚠ until that step is done.
 - **avoid:** can't be backed. Leave it out of anything the client sees.
 
-What you write about the client's situation (their season, budget, plans, worries) comes from the user or a source. When it comes from neither, ask, or leave it out.
+What you write about the client's situation (their season, budget, plans, worries) comes from the user, the client, the proposal or a cited source. When it comes from none of these, mark it ⚠ and ask, or leave it out.
 
 ## Step 6: Plan the follow-up
 
@@ -115,13 +115,19 @@ Read [references/follow-up.md](references/follow-up.md) when writing the plan or
 
 ## Output
 
-Build and Rework deliver these three parts, in this order. Follow up delivers part 3. Keep the answer short enough to read in one sitting: the offer sheet about a page, the note under 500 words, each draft under 100 words.
+Build and Rework deliver these three parts, in this order. Follow up delivers part 3. Keep the answer short enough to read in one sitting: the offer sheet under 800 words, the note under 600 words plus its Numbers table, each draft under 100 words.
 
 ### 1. Offer sheet (for the client)
 
-The offer sheet uses only claims tagged **safe now**. Everything else waits in the note until the user confirms it.
+Everything in the offer sheet that isn't safe now carries ⚠:
+- terms the user hasn't confirmed, which includes every new or changed price, option, service level, guarantee, remedy, bonus, date and limit
+- statements about the client that didn't come from the user, the client, the proposal or a cited source
+
+Claims tagged avoid don't appear.
 
 ```markdown
+*Before sending: confirm or change everything marked ⚠, then remove the marks.*
+
 # <Offer name>
 For <client>: <dream outcome, in their words>
 
@@ -149,15 +155,15 @@ For <client>: <dream outcome, in their words>
 
 Four parts, in this order:
 
-1. **Decide:** a numbered list, one line each, of every price, option, service level, guarantee and remedy, bonus, date and limit that the offer introduces or changes, and every assumption a figure rests on. Each can be answered yes or no.
-2. **Numbers:** one table, with estimates marked "est.":
+1. **Decide:** a numbered list with one line for every ⚠ in the offer sheet, plus every assumption a figure rests on. Each can be answered yes or no.
+2. **Numbers:** one table with a row for every price in the offer sheet. Each option's one-time and recurring prices go on separate rows, and every add-on, single service, bonus and buy-out gets its own row. Mark estimates "est." and flag any price below its floor:
 
    | Option | Labour (hours × rate) | Costs | Floor | Price | Margin | Value to client | Value ÷ price |
    |---|---|---|---|---|---|---|---|
 
    Under it, one line on how the value was worked out.
 3. **What changed** (Rework only): one line per change, old → new, with the method behind it.
-4. **Claims:** one line for each claim tagged "safe once" (with its step) or "avoid".
+4. **Claims:** one line per claim about results, figures or the client, grouped as safe now (with its source), safe once (with its step), and avoid.
 
 ### 3. Follow-up plan
 
