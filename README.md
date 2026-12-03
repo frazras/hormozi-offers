@@ -16,13 +16,11 @@ It's built for people who sell services: web and software work, marketing, consu
 
 **The offer sheet** (for the client) has the offer's name and result, what's included and the obstacle each part removes, two or three options, a guarantee, bonuses, the real reason to decide by a date, and the terms.
 
-**The note** (for you, not the client) lists:
-- the decisions it needs from you (every new price, guarantee, bonus and date)
-- each option's price against its cost floor and margin
-- the client's value worked out from their own numbers
-- what changed and why
-- the assumptions it made
-- claims that need a step before they're safe to make
+**The note** (for you, not the client) has four parts:
+- **Decide:** one yes-or-no line for every ⚠ on the offer sheet (every new price, option, guarantee, bonus and date) and for every assumption behind a figure.
+- **Numbers:** every price against its cost floor, its margin, and what it's worth to the client, worked out from their own numbers.
+- **What changed** (reworks only): old against new, and why.
+- **Claims:** what's safe to say now, what's safe once a named step is done, and what to avoid.
 
 **The follow-up plan** dates each touch from today and gives each one something new and true to say, including a smaller first step for a client who isn't ready for the whole thing.
 
@@ -140,7 +138,7 @@ Two common claims were left out for lack of a source: that value should be at le
 
 ## How it was tested
 
-The skill was written test-first, as [superpowers' writing-skills](https://github.com/obra/superpowers) describes. Fresh Claude agents ran the same scenarios twice, first without the skill and then with it, and a separate agent graded each answer against a fixed checklist.
+The skill was written test-first, as [superpowers' writing-skills](https://github.com/obra/superpowers) describes. Fresh Claude agents ran the same scenarios twice, first without the skill and then with it, and a separate agent graded each answer against a fixed checklist. The skill changed between runs (see below), and each score is from that scenario's last run.
 
 | Scenario | Without the skill | With the skill |
 |---|---|---|

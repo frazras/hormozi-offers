@@ -181,7 +181,7 @@ Four parts, in this order:
 | A deadline nobody set | "[date to confirm]", and ask |
 | A discount as the main pull | Bonuses that remove obstacles |
 | A promise of rankings or sales, no strings | A guarantee on what's in reach, or with a condition |
-| Guessing the client's situation in a draft | Only what the user or a source says |
+| Guessing the client's situation in a draft | Only what the user, the client or a source says; anything else gets ⚠ and a question |
 | Quietly fixing a total that doesn't add up | List the mismatch and ask |
 | "Just checking in" follow-ups | Each touch adds something new and true |
 
