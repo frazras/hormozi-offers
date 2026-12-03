@@ -1,0 +1,13 @@
+{
+  "name": "hormozi-offers",
+  "version": "1.0.0",
+  "description": "Build offers from a list of work, rework the pricing in client proposals, and plan follow-ups, using the methods in Alex Hormozi's $100M Offers and $100M Money Models.",
+  "author": {
+    "name": "frazras",
+    "url": "https://github.com/frazras"
+  },
+  "homepage": "https://github.com/frazras/hormozi-offers",
+  "repository": "https://github.com/frazras/hormozi-offers",
+  "license": "MIT",
+  "keywords": ["hormozi", "offers", "pricing", "proposals", "grand-slam-offer", "money-models", "downsell", "follow-up"]
+}
