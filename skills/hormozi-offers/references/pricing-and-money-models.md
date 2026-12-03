@@ -34,7 +34,7 @@ Work from the client's own numbers, and show the formula:
 
 Tag every input (safe now, safe once a step, avoid). When the inputs are guesses, give a low and a likely figure, not a single one.
 
-**Break-even** is the easiest test for a client to judge: how many new customers a month pay for the offer? Monthly price ÷ (average sale × gross margin) = customers needed. If that number is small next to what the work can bring, the price is easy to defend.
+**Break-even** is the easiest test for a client to judge: how many extra sales a month pay for the offer? Monthly price ÷ (average sale × gross margin) = sales needed. If that number is small next to what the work can bring, the price is easy to defend.
 
 ## 3. Setting the price
 
@@ -46,7 +46,7 @@ Tag every input (safe now, safe once a step, avoid). When the inputs are guesses
 
 ## 4. Options: premium, recommended, downsell
 
-Hormozi's **ten-times and one-tenth test** gives the options their content:
+Adapted from Hormozi's **ten-times and one-tenth test**, which he uses to generate delivery ideas, to fill the options:
 
 - What would you deliver if the client paid ten times the price? The best of those ideas form the **premium** option: faster, more done for them, more access.
 - What would you still deliver if they paid a tenth? That core is the **downsell**.
@@ -77,7 +77,7 @@ The named tactics, with uses in service work:
 |---|---|---|---|
 | Attraction | Decoy | Advertise a stripped-down version; sell the full one beside it | A small fixed-price package shown next to the full one |
 | Attraction | Pay less now or pay more later | Pay full price later if satisfied, or a discount now plus bonuses | Start now and pay after an agreed first result, or pay less upfront with extras |
-| Attraction | Buy X, get Y free | More free than paid | Pay for three months of a service and the fourth is free |
+| Attraction | Buy X, get Y free | More free than paid | Rarely fits client work |
 | Attraction | Win your money back | Pay, then earn the fee back as cash or credit by hitting set goals | Rarely fits client work; he uses it only where under 5% would claim |
 | Attraction | Giveaways | A prize for one; a discounted offer for the rest | Rarely fits client work |
 | Upsell | Classic | Offer the fix for the next problem the purchase creates, when it appears | Online payments, once website orders grow |
@@ -95,7 +95,7 @@ The named tactics, with uses in service work:
 
 ## 6. Payment terms and subscriptions
 
-- **Pay in full or in parts:** instalments make a large price easier to say yes to. A small discount for paying in full is the one discount in Hormozi's payment-plan ladder. The other steps keep the total the same and change only when it's paid.
+- **Pay in full or in parts:** instalments make a large price easier to say yes to. A small discount for paying in full is the one discount in Hormozi's payment-plan ladder. Most of the other steps keep the total the same and change only when it's paid.
 - **Subscriptions:** a monthly fee for ongoing work. State the minimum term, the notice period, and what happens at the end of the term.
 - **Ownership:** if the client comes to own something (a website, code, content) after a period, say when and on what condition. It's a reason to stay subscribed.
 - **Cancelling:** make the exit terms plain. Clear terms reduce the risk the client feels.

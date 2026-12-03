@@ -77,8 +77,9 @@ Read [references/pricing-and-money-models.md](references/pricing-and-money-model
 - Give 2 or 3 options that differ in scope, not just in how payment is split:
   - **Premium** (optional): more speed, scope or access. Shown first, so the recommended option reads as reasonable.
   - **Recommended:** the full offer.
-  - **Downsell:** a smaller way in, such as less scope, a pilot, fewer features or a payment plan. It has its own floor, and it changes what's included or how it's paid, never just the price of the same work.
+  - **Downsell:** a smaller way in: less scope, a pilot, or fewer features. It has its own floor, and it never offers the same work for less. Payment plans go in the terms, or come after a no (see the reference).
 - Add value before cutting price. If the offer leans on a discount, back it with bonuses or replace it with them.
+- Show a "regular" or "was" price only if clients really pay it. Ask about any such price already in the proposal, and mark it ⚠ until the user confirms.
 - Use the proposal's currency and rounding.
 
 ## Step 4: Build the offer
@@ -91,9 +92,9 @@ Read [references/pricing-and-money-models.md](references/pricing-and-money-model
 
 The rules those parts must meet:
 
-- The guarantee covers what the user controls, or puts a condition on what the client does: "If you send the review link after every order and we haven't passed 50 reviews by <date>, the next month is free."
+- The guarantee covers what the user controls (dates, deliverables, response times) or a result the client's own actions drive: "If you send the review link after every order and we haven't passed 50 reviews by <date>, the next month is free." Rankings, sales and enquiries are never guaranteed, with or without a condition. If the user asks for one, the note says who controls that result and what one claim would cost.
 - Each bonus removes a named obstacle, and is something people would pay for on its own.
-- **A date or a limit appears in the offer only if the user gave it or the proposal already states it.** Otherwise write "[date to confirm]" and ask for it.
+- **A date or a limit appears in the offer only if the user gave it or the proposal already states it, and the user confirms it's real, what happens when it passes, and that they'll enforce it.** Otherwise write "[date to confirm]" and ask.
 
 ## Step 5: Tag the claims
 
@@ -180,7 +181,7 @@ Four parts, in this order:
 | A downsell with no floor | Work out its floor from its own scope |
 | A deadline nobody set | "[date to confirm]", and ask |
 | A discount as the main pull | Bonuses that remove obstacles |
-| A promise of rankings or sales, no strings | A guarantee on what's in reach, or with a condition |
+| A guarantee of rankings, sales or enquiries | A guarantee on dates, deliverables, or results the client's own actions drive |
 | Guessing the client's situation in a draft | Only what the user, the client or a source says; anything else gets ⚠ and a question |
 | Quietly fixing a total that doesn't add up | List the mismatch and ask |
 | "Just checking in" follow-ups | Each touch adds something new and true |

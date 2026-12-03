@@ -28,9 +28,9 @@ It's built for people who sell services: web and software work, marketing, consu
 
 1. **Reads the numbers** (reworks only). Every price and term, from every page, the order form and your notes. It recomputes the totals and lists any mismatch before changing anything.
 2. **Works out the floor.** Hours × rate + real costs, for every option and every smaller first step. If you don't give hours or a rate, it asks, or labels the floor an estimate.
-3. **Works out the value** with Hormozi's Value Equation: the dream outcome and the client's belief they'll get it, against the time it takes and the effort it asks of them. It prices the result, not the hours.
+3. **Works out the value.** Hormozi's Value Equation shows how valuable the offer feels to the client: the dream outcome and their belief they'll get it, against the time it takes and the effort it asks. Separately, it works out what the result is worth in money, from the client's own numbers, and prices the result, not the hours.
 4. **Sets prices and options:** a premium option shown first, the recommended offer, and a downsell with its own floor. It adds value before cutting price.
-5. **Builds the offer:** obstacles turned into solutions, trimmed and stacked, then named, guaranteed and given bonuses. A date or limit appears only if you gave it or the proposal states it.
+5. **Builds the offer:** obstacles turned into solutions, trimmed and stacked, then named, guaranteed and given bonuses. A date or limit appears only if you gave it or the proposal states it, and you confirm it's real and will be enforced.
 6. **Tags every claim** as safe now, safe once a named step is done, or avoid.
 7. **Plans the follow-up** as drafts only. You send them.
 
@@ -49,7 +49,7 @@ It asks one question at a time, with a suggested answer you can accept with "yes
 
 ```bash
 git clone https://github.com/frazras/hormozi-offers.git
-cp -r hormozi-offers/skills/hormozi-offers ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -R hormozi-offers/skills/hormozi-offers ~/.claude/skills/
 ```
 
 Start a new session and the skill is available. Use one install method, not both, or the skill appears twice.
@@ -84,7 +84,7 @@ In a real session it asks its questions one at a time. In the test it couldn't, 
 | **Full plan (recommended)** ⚠ | Catalogue website with WhatsApp ordering, Google profile care, 12 posts a month, site care, monthly report, and three bonuses | US$4,800 to build, then US$1,000 a month ⚠ | 6-month minimum, then month to month ⚠ |
 | **Starter** ⚠ | Their 100 best sellers with WhatsApp ordering, the Google profile, 4 posts a month, site care and the monthly report; no bonuses | US$3,000 to build, then US$500 a month ⚠ | 3-month minimum ⚠; move up within 6 months by paying the US$1,800 difference ⚠ |
 
-**Guarantee:** the site is live within 6 weeks of receiving the product spreadsheet, as long as the store sends it and answers questions within 2 working days. If that date is missed, the next month of care is free, and work carries on until the site is live.
+**Guarantee** ⚠: the site is live within 6 weeks of receiving the product spreadsheet, as long as the store sends it and answers questions within 2 working days. If that date is missed, the next month of care is free, and work carries on until the site is live.
 
 **Numbers, from the note to the user (year one, US$):**
 
@@ -104,7 +104,7 @@ Every date in the offer was left as "[date to confirm]", and the note opened wit
 ## What it won't do
 
 - Invent deadlines, scarcity, facts about the client, or "regular" prices nobody pays.
-- Promise rankings or sales outright. It guarantees what you control, or puts a condition on the client's part.
+- Guarantee rankings, sales or enquiries. It guarantees what you control, or results the client's own actions drive.
 - Quietly fix a total that doesn't add up. It shows you the mismatch first.
 - Send anything. Every message is a draft.
 - Decide tax or legal questions. It flags them.
@@ -114,7 +114,7 @@ Every date in the offer was left as "[date to confirm]", and the note opened wit
 
 | Method | Source | Used for |
 |---|---|---|
-| Value Equation | *$100M Offers* | Working out and raising the value |
+| Value Equation | *$100M Offers* | Judging and raising how valuable the offer feels |
 | Starving crowd: pain, money, easy to reach, growing | *$100M Offers* | Deciding who to sell to |
 | Grand Slam Offer steps, the delivery cube, trim and stack | *$100M Offers* | Building the package |
 | Premium pricing and the virtuous cycle of price | *$100M Offers* | Setting the price |
@@ -125,7 +125,7 @@ Every date in the offer was left as "[date to confirm]", and the note opened wit
 | The 30-day aim and the payment-plan ladder | *$100M Money Models* | Upfront fees and payment terms |
 | Follow up several times; switch channels; the nine-word email | *$100M Leads* | The follow-up plan |
 
-The books don't cover a proposal that has gone quiet, so the follow-up schedule is a practical default built around that outreach advice. It says so in the skill.
+We found nothing in the books about a proposal that has gone quiet, so the follow-up schedule is our own default, borrowing from that outreach advice. The skill says so.
 
 The methods are summarised in our own words. No text from the books is reproduced. The books are listed at [acquisition.com/books](https://www.acquisition.com/books).
 
@@ -157,7 +157,7 @@ Without the skill, the same model never got the arithmetic wrong and never used 
 The tests also caught faults in the skill itself, and they were fixed before release:
 - **Length.** Its first answers ran two to three times longer than the baseline. The note to the user is now four fixed parts, with word limits.
 - **Guesses about the client.** They reached the offer sheet. Anything unconfirmed now carries ⚠ and a matching line in the decision list.
-- **A bad recommendation.** It once recommended an option worth less to the client than its price. Now it won't.
+- **A bad recommendation.** It once recommended an option worth less to the client than its price. A rule now forbids it, and the final runs kept to it.
 
 ## Credits
 

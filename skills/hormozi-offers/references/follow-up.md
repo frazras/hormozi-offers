@@ -20,9 +20,9 @@ Plan for a client who hasn't decided yet. When building the offer, hold back a f
 
 ## 2. The schedule
 
-Hormozi's books don't cover a proposal that has gone quiet. This schedule is a practical default, shaped by his outreach advice in *$100M Leads*: follow up several times, not once; if one channel gets no reply, try another (email, then WhatsApp or a call); and for a contact who has gone cold, ask one short question about their goal ("Are you still looking to <goal>?"), the nine-word email he credits to Dean Jackson.
+We found nothing in Hormozi's books about a proposal that has gone quiet, so this schedule is a practical default of our own. It borrows three points from his outreach advice in *$100M Leads*: follow up more than once (he suggests two or three more tries before moving on); if one channel gets no reply, try another (email, then WhatsApp or a call); and for a contact who has gone cold, ask one short question about their goal ("Are you still looking to <goal>?"), the nine-word email he credits to Dean Jackson. Our default has more touches than his outreach advice, spread to the proposal's validity date.
 
-Date every touch from today, then fit the spacing to the proposal's validity. A default for a 30-day validity:
+For a proposal not yet sent, count the days from the send date. For one already sent, start today and drop the touches already past. Fit the spacing to the proposal's validity. A default for a 30-day validity:
 
 | When | Touch |
 |---|---|
@@ -52,12 +52,12 @@ Choose from these, one per message:
 
 - Under 100 words, in the user's voice.
 - One new thing and one easy ask, such as a yes-or-no question or two call times.
-- The facts about the client come from the user or a source. A guess about their season, budget or mood stays out.
+- The facts about the client come from the user, the client, the proposal or a cited source. A guess about their season, budget or mood stays out.
 - A plain mention of time passing is fine ("I sent the proposal last week"). Pressure and guilt aren't.
 
 ## 5. The smaller first step
 
-When the full offer seems too big, offer a downsell: less scope, a pilot, fewer features, or a payment plan. Before offering it:
+When the full offer seems too big, offer a downsell: less scope, a pilot or fewer features. When the scope is right but paying at once is the problem, offer the same scope paid over time. Before offering a smaller scope:
 
 - Work out its floor from its own scope (see [pricing-and-money-models.md](pricing-and-money-models.md)).
 - Make sure it leads to the full offer: "Start with <smaller scope>; we add the rest when you're ready."

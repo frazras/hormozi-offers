@@ -19,7 +19,7 @@ A guarantee moves risk from the buyer to the seller, which raises the buyer's be
 | Unconditional | Money back, no questions asked | Low prices, or delivery that rarely fails |
 | Conditional | A remedy if the client does their part and the result still doesn't come | Results depend on the client's actions; the remedy can be better than a refund |
 | Anti-guarantee | All sales final, with the reason stated | Work that can't be returned once delivered, such as custom builds or handed-over code |
-| Implied | Payment tied to performance: pay per result, a share of revenue, or fees that start after a result | The result is measurable and mostly within the seller's control |
+| Implied | Payment tied to performance: pay per result, a share of revenue, or fees that start after a result | The result is measurable and mostly within the seller's control. It ties fees to a result rather than promising one |
 
 **Conditional remedies** that suit service work:
 
@@ -32,13 +32,13 @@ A guarantee moves risk from the buyer to the seller, which raises the buyer's be
 
 **Writing one:**
 
-1. Promise something the user controls (a delivery date, a set of deliverables, a response time) or something measurable that the client's actions drive (reviews, enquiries).
+1. Promise something the user controls (a delivery date, a set of deliverables, a response time) or something measurable that the client's own actions drive (reviews from customers they ask).
 2. Put a condition on the client's part that both sides can check: they send the review link after every order, approve drafts within two days, attend the monthly call.
 3. Name the remedy and its limit: one free month, not "free forever".
 4. Give the guarantee a name.
 5. Check the cost: if one client in ten claims it, can the user afford the remedy? Put the answer in the note.
 
-Rankings, sales and other results that depend on third parties (search engines, the market) are not promised outright. Promise the work that drives them, or put a condition on the client's part.
+Rankings, sales and enquiries depend on third parties (search engines, the market), so they are never guaranteed, even with a condition. Promise the work that drives them. When the user asks for such a guarantee, the note says who controls the result and what one claim would cost.
 
 ## 2. Bonuses
 
@@ -58,7 +58,7 @@ Bonuses add value without lowering the price, and they work best when each one r
 
 **Scarcity** limits how many: clients taken per month, start slots, places on a bonus. **Urgency** limits how long: a validity date, a start date, a bonus that ends, a price that changes.
 
-Both must be true and kept. For each one, write down:
+Both must be true and kept. For each one, confirm with the user, and write down:
 
 - **The source:** the user said so, or the proposal states it.
 - **What happens after it passes:** the price changes, the bonus is withdrawn, the start moves to the next slot.
@@ -84,7 +84,7 @@ A name tells the right client the offer is for them. Hormozi's MAGIC formula use
 - **I**ndicate a time **interval**: how soon results come.
 - **C**omplete with a **container word**: program, plan, system, sprint, package.
 
-Example, for a dental practice: "The New-Patient Map Plan: top-three map results for practices in <town> in 90 days." Check that every word is true: a result in the name is a claim, and gets a tag.
+Example, for dental practices: "The <Town> Dental Booking Plan: online booking and a complete Google profile in 30 days." Every part of it is within the seller's reach. A result in a name is a claim: tag it, and keep it to what the seller controls.
 
 A name can change while the contents stay the same, which is a cheap way to refresh an offer that has stopped working.
 
