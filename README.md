@@ -138,7 +138,7 @@ Two common claims were left out for lack of a source: that value should be at le
 
 ## How it was tested
 
-The skill was written test-first, as [superpowers' writing-skills](https://github.com/obra/superpowers) describes. Fresh Claude agents ran the same scenarios twice, first without the skill and then with it, and a separate agent graded each answer against a fixed checklist. The skill changed between runs (see below), and each score is from that scenario's last run.
+The skill was written test-first, as [superpowers' writing-skills](https://github.com/obra/superpowers) describes. Fresh Claude agents ran the same scenarios twice, first without the skill and then with it, and a separate agent graded each answer against a fixed checklist. The skill changed between runs (see below). Each score is from that scenario's last run: Build and Rework last ran just before the final review's fixes; the other rows ran on the released version.
 
 | Scenario | Without the skill | With the skill |
 |---|---|---|
@@ -146,6 +146,7 @@ The skill was written test-first, as [superpowers' writing-skills](https://githu
 | Rework a real client proposal (kept private) | 8 of 10 | 10 of 10 |
 | Follow up a proposal after 9 days of silence | 5 of 6 | 6 of 6 |
 | Five edge cases: a total that doesn't add up; no hours or rate; a request to guarantee Google rankings; a request for a made-up deadline; five weeks of silence | 3 of 5 | 5 of 5 |
+| Two cases added after the final review: a "regular price" nobody pays; a request for a cheaper option | not run | 2 of 2 |
 
 Without the skill, the same model never got the arithmetic wrong and never used hype. It did:
 - price the work at exactly hours × rate
@@ -158,6 +159,7 @@ The tests also caught faults in the skill itself, and they were fixed before rel
 - **Length.** Its first answers ran two to three times longer than the baseline. The note to the user is now four fixed parts, with word limits.
 - **Guesses about the client.** They reached the offer sheet. Anything unconfirmed now carries ⚠ and a matching line in the decision list.
 - **A bad recommendation.** It once recommended an option worth less to the client than its price. A rule now forbids it, and the final runs kept to it.
+- **Guarantees.** An independent review found it would still promise page one of Google if the client met conditions, and a test confirmed it. Rankings, sales and enquiries are now never guaranteed.
 
 ## Credits
 
