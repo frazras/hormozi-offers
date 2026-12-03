@@ -99,7 +99,7 @@ The rules those parts must meet:
 Tag every claim about results, figures or the client:
 
 - **safe now:** from the user, the proposal, or a cited source.
-- **safe once <step>:** true after a named step, such as "once the client confirms their average order".
+- **safe once <step>:** true after a named step, such as "once the client confirms their average order". It stays out of the offer sheet until that step is done.
 - **avoid:** can't be backed. Leave it out of anything the client sees.
 
 What you write about the client's situation (their season, budget, plans, worries) comes from the user or a source. When it comes from neither, ask, or leave it out.
@@ -115,9 +115,11 @@ Read [references/follow-up.md](references/follow-up.md) when writing the plan or
 
 ## Output
 
-Build and Rework deliver these three parts, in this order. Follow up delivers part 3.
+Build and Rework deliver these three parts, in this order. Follow up delivers part 3. Keep the answer short enough to read in one sitting: the offer sheet about a page, the note under 500 words, each draft under 100 words.
 
 ### 1. Offer sheet (for the client)
+
+The offer sheet uses only claims tagged **safe now**. Everything else waits in the note until the user confirms it.
 
 ```markdown
 # <Offer name>
@@ -145,12 +147,17 @@ For <client>: <dream outcome, in their words>
 
 ### 2. Note to the user (not for the client)
 
-- **Your decisions:** every price, option, guarantee and remedy, bonus, date and limit that this offer introduces or changes, each listed for a yes or no.
-- **Floors and margins:** each option, add-on and downsell, with its price, floor, margin and value-to-price ratio. Estimates labelled.
-- **Value worked out:** the inputs, each with its tag.
-- **What changed and why** (Rework): old → new, and the method behind each change.
-- **Assumptions and open questions:** everything assumed, and every term to confirm.
-- **Claims to fix:** each "safe once" with its step; each "avoid" and where it was removed.
+Four parts, in this order:
+
+1. **Decide:** a numbered list, one line each, of every price, option, service level, guarantee and remedy, bonus, date and limit that the offer introduces or changes, and every assumption a figure rests on. Each can be answered yes or no.
+2. **Numbers:** one table, with estimates marked "est.":
+
+   | Option | Labour (hours × rate) | Costs | Floor | Price | Margin | Value to client | Value ÷ price |
+   |---|---|---|---|---|---|---|---|
+
+   Under it, one line on how the value was worked out.
+3. **What changed** (Rework only): one line per change, old → new, with the method behind it.
+4. **Claims:** one line for each claim tagged "safe once" (with its step) or "avoid".
 
 ### 3. Follow-up plan
 
